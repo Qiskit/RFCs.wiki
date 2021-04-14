@@ -1,4 +1,4 @@
-## qiskit (metapackage) 
+## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 
  **0.26** (approx. date: ??)
   * ??
