@@ -33,3 +33,11 @@
 ### qiskit-experiments @
  0.1: <approximate date>
  * ??
+
+```
+### [repo name](repo link) [github user keeping this list updated](link github user keeping this list updated)
+
+ [**next version**](link to the milestone if exists) (date or approximated date of release)
+ * Epic name (optional, a link to the epic issue in the repo)
+ * Epic name
+```
