@@ -13,6 +13,7 @@ This is a living document detailing upcoming releases of qiskit. Dates and conte
 
 Key contact: [@mtreinish](https://github.com/mtreinish)
 
+
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
@@ -20,6 +21,7 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
  * Some initial runtime support (dump a circuit with QASM3 conditionals)
 
 Key contact: [@1ucian0](https://github.com/1ucian0)
+
 
 ## [qiskit-aer](https://github.com/Qiskit/) 
 
@@ -29,6 +31,7 @@ Key contact: [@1ucian0](https://github.com/1ucian0)
 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
+
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
  
 ### 0.2
@@ -36,6 +39,7 @@ Key contact: [@chriseclectic](https://github.com/chriseclectic)
  * ??
 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
+
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
  
@@ -45,6 +49,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
+
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
  
 ### 0.2
@@ -53,6 +58,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
+
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
  
 ### 0.13
@@ -60,6 +66,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
  * ??
 
 Key contact: [@jyu00](https://github.com/jyu00)
+
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
  
@@ -76,7 +83,8 @@ Key contact: @
 ```
 ## [repo name](repo link)
 
- [**next version**](link to the milestone if exists) (approx. date: date or approximated date of release)
+###  [next version number](link to the milestone if exists) 
+**(approx. date: date or approximated date of release)**
  * Epic description (optional: a link to the epic issue in the repo)
  * Epic description...
 
