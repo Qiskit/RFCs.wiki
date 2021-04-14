@@ -26,8 +26,8 @@
  0.2: <approximate date>
  * ??
 
-### qiskit-ibmq-provider https://github.com/Qiskit/qiskit-ibmq-provider/) @
- 0.9: <approximate date>
+### [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) [https://github.com/jyu00](@jyu00)
+ 0.13: <approximate date>
  * ??
 
 ### qiskit-experiments @
