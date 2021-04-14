@@ -29,14 +29,14 @@ Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
-## qiskit-nature 
+## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
  
 0.2: <approximate date>
  * ??
 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
-## qiskit-finance 
+## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
  
 0.2: <approximate date>
  * ??
@@ -50,7 +50,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
 Key contact: [@jyu00](https://github.com/jyu00)
 
-## qiskit-experiments 
+## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
  
 0.1: <approximate date>
  * ??
