@@ -2,7 +2,8 @@ This is a living document detailing upcoming releases of qiskit. Dates and conte
 
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 
- **0.26** (approx. date: ??)
+###0.26
+**(approx. date: ??)**
   * ??
 
  **0.?** (approx. date: at the end of 2021?)
