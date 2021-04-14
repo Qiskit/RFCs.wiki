@@ -22,7 +22,7 @@ Key contact: [@1ucian0](https://github.com/1ucian0)
 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
-## qiskit-optimization 
+## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
  
 0.2: <approximate date>
  * ??
