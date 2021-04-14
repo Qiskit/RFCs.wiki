@@ -1,44 +1,45 @@
-### qiskit (metapackage) 
+## qiskit (metapackage) 
 Key contact: [@mtreinish](https://github.com/mtreinish)
+
  **0.26**
 
  **0.?** (at the end of 2021?)
   * Remove Ignis
   * Remove Aqua
 
-### [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
+## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)
 
  [**0.18**](https://github.com/Qiskit/qiskit-terra/milestone/17) (around June)
  * Some initial runtime support (dump a circuit with QASM3 conditionals)
 
-### [qiskit-aer](https://github.com/Qiskit/) 
+## [qiskit-aer](https://github.com/Qiskit/) 
 Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
  0.9: <approximate date>
  * ??
 
-### qiskit-optimization 
+## qiskit-optimization 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
  0.2: <approximate date>
  * ??
 
-### qiskit-nature 
+## qiskit-nature 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
  0.2: <approximate date>
  * ??
 
-### qiskit-finance 
+## qiskit-finance 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
  0.2: <approximate date>
  * ??
 
-### [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
+## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@jyu00](https://github.com/jyu00)
  0.13: <approximate date>
  * ??
 
-### qiskit-experiments 
+## qiskit-experiments 
 Key contact: @
  0.1: <approximate date>
  * ??
