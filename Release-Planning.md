@@ -1,3 +1,5 @@
+This is a living document detailing upcoming releases of qiskit. Dates and content are subject to change.
+
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 
  **0.26** (approx. date: ??)
