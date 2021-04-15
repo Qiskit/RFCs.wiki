@@ -1,15 +1,8 @@
 This is a living document detailing upcoming releases of qiskit. Dates and content are subject to change.
 
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
-
-### 0.26
-**(approx. date: ??)**
-  * ??
-
-### 0.?
-**(approx. date: at the end of 2021?)**
-  * Remove Ignis
-  * Remove Aqua
+  * Remove Aqua (at the end of deprecation cycle after final release at the end of June)
+  * Remove Ignis (once deprecated 3 months after the deprecation release)
 
 Key contact: [@mtreinish](https://github.com/mtreinish)
 
