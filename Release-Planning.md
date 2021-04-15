@@ -51,6 +51,13 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
+## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
+ 
+### 0.2
+**(approx. date: ??)**
+ * ??
+
+Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
  
