@@ -71,10 +71,10 @@ Key contact: [@jyu00](https://github.com/jyu00)
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
  
 ### 0.1
-**(approx. date: ??)**
+**(approx. date: late May)**
  * ??
 
-Key contact: @
+Key contact: [@coruscating](https://github.com/coruscating)
 
 
 
