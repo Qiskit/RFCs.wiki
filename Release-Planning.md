@@ -10,9 +10,12 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
+**(approx. date: early May)**
+ * Richer Count object
+
+### [0.19](https://github.com/Qiskit/qiskit-terra/milestone/18) 
 **(approx. date: around June)**
  * Some initial runtime support (dump a circuit with QASM3 conditionals)
-
 Key contact: [@1ucian0](https://github.com/1ucian0)
 
 
