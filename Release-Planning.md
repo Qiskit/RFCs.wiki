@@ -16,6 +16,7 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 ### [0.19](https://github.com/Qiskit/qiskit-terra/milestone/18) 
 **(approx. date: around June)**
  * Some initial runtime support (dump a circuit with QASM3 conditionals)
+
 Key contact: [@1ucian0](https://github.com/1ucian0)
 
 
