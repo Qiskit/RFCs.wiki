@@ -11,11 +11,12 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
 **(approx. date: early May)**
- * Richer Count object
+ * Initial near-time computing support https://github.com/Qiskit/qiskit-terra/issues?q=is%3Aissue+label%3ANTC
+   * Richer Count object https://github.com/Qiskit/qiskit-terra/pull/6269
 
 ### [0.19](https://github.com/Qiskit/qiskit-terra/milestone/18) 
 **(approx. date: around June)**
- * Some initial runtime support (dump a circuit with QASM3 conditionals)
+ * Initial QASM3 support
 
 Key contact: [@1ucian0](https://github.com/1ucian0)
 
