@@ -41,8 +41,8 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
  
-### 0.2
-**(approx. date: ??)**
+### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
+**(approx. date: End of June)**
  * ??
 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
@@ -58,8 +58,8 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
  
-### 0.2
-**(approx. date: ??)**
+### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=60761983e04f602731f47292&repos=137125898,331032371,342885422,333498711,329700534)
+**(approx. date: end of June)**
  * ??
 
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
