@@ -67,8 +67,8 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
  
 ### 0.13
-**(approx. date: ??)**
- * ??
+**(approx. date: First week of May)**
+ * Runtime service support
 
 Key contact: [@jyu00](https://github.com/jyu00)
 
