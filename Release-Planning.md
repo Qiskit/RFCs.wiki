@@ -10,11 +10,6 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
-**(approx. date: early May)**
- * Initial near-time computing support https://github.com/Qiskit/qiskit-terra/issues?q=is%3Aissue+label%3ANTC
-   * Richer Count object https://github.com/Qiskit/qiskit-terra/pull/6269
-
-### [0.19](https://github.com/Qiskit/qiskit-terra/milestone/18) 
 **(approx. date: around June)**
  * Initial QASM3 support
 
@@ -42,7 +37,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
  
 ### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
-**(approx. date: Early May)**
+**(approx. date: May 10)** Release might be not necessary... 
  * VQE program object
 
 ### [0.3](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
