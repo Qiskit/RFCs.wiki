@@ -12,6 +12,9 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
 **(approx. date: around June)**
  * Initial QASM3 support
+ * control flow in circuits (kevin)
+ * inserting simulator errors in circuits (itoko and chris)
+ * qiskit near time program (lev)
 
 Key contact: [@1ucian0](https://github.com/1ucian0)
 
@@ -65,9 +68,13 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
+
+to be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
  
-### 0.13
-**(approx. date: First week of May)**
+### 0.14
+ * 
+
+### 0.13 May 7th
  * Runtime service support
 
 Key contact: [@jyu00](https://github.com/jyu00)
