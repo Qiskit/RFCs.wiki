@@ -10,7 +10,7 @@ Key contact: [@mtreinish](https://github.com/mtreinish)
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
-**(approx. date: around June)**
+**(approx. date: June 22nd)**
  * Initial QASM3 support
  * control flow in circuits (kevin)
  * inserting simulator errors in circuits (itoko and chris)
