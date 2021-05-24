@@ -83,7 +83,7 @@ Key contact: [@jyu00](https://github.com/jyu00)
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
  
 ### 0.1
-**(approx. date: late May)**
+**(approx. date: late June to coincide with Terra release)**
  * First release: key experiments like RB, tomography, QV, T1, T2*
 
 Key contact: [@coruscating](https://github.com/coruscating)
