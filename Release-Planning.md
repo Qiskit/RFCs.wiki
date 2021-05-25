@@ -10,7 +10,7 @@ https://qiskit.org/documentation/release_notes.html
 
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
-Key contact: [@1ucian0](https://github.com/1ucian0)
+Key contact: [@1ucian0](https://github.com/1ucian0)  
 Current release: 0.17
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
