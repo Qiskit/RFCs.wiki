@@ -84,6 +84,7 @@ Current release: 0.13
 to be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
  
 ### 0.14
+**(approx. date: early June, coordinated with qiskit-experiments)**
  * 
 
 ### 0.13 May 7th
@@ -96,7 +97,7 @@ Key contact: [@coruscating](https://github.com/coruscating)
 Current release: n/a 
 
 ### 0.1
-**(approx. date: late June)**
+**(approx. date: early June)**
  * First release: key experiments like RB, tomography, QV, T1, T2*
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
@@ -104,7 +105,7 @@ Key contact: ??
 Current release: 0.6 
 
 ### 0.7
-**(approx. date: late June)**
+**(approx. date: early June, coordinated with qiskit-experiments)**
  * Deprecates the methods and functions that are going to live in qiskit-experiments
 
 
