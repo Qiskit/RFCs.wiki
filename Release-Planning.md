@@ -52,13 +52,8 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: 0.1  
 
 ### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
-**(approx. date: May 10)** It is not confirmed if `VQEProgram` is necessary in nature yet. If not, next release will be June) 
- * `VQEProgram` object for runtime support
-
-### [0.3](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
 **(approx. date: End of June)**
  * ??
-
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
