@@ -80,10 +80,8 @@ to be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
  
 ### 0.14
 **(approx. date: early June, coordinated with qiskit-experiments)**
- * 
 
-### 0.13 May 7th
- * Runtime service support
+ * ??
 
 
 
