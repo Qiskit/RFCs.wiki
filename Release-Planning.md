@@ -96,8 +96,16 @@ Key contact: [@coruscating](https://github.com/coruscating)
 Current release: n/a 
 
 ### 0.1
-**(approx. date: late June to coincide with Terra release)**
+**(approx. date: late June)**
  * First release: key experiments like RB, tomography, QV, T1, T2*
+
+## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
+Key contact: ??    
+Current release: 0.6 
+
+### 0.7
+**(approx. date: late June)**
+ * Deprecates the methods and functions that are going to live in qiskit-experiments
 
 
 ***
@@ -106,11 +114,11 @@ Current release: n/a
 ## Template:
 ```
 ## [repo name](repo link)
+Key contact: [github user keeping this list updated](link github user keeping this list updated)
 
 ###  [next version number](link to the milestone if exists) 
 **(approx. date: date or approximated date of release)**
  * Epic description (optional: a link to the epic issue in the repo)
  * Epic description...
 
-Key contact: [github user keeping this list updated](link github user keeping this list updated)
 ```
