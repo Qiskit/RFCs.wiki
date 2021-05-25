@@ -25,7 +25,6 @@ Current release: 0.17
 **(approx. date: July 22nd)**
  * Initial QASM3 i/o support (luciano)
  * control flow in circuits (kevin)
-
  * inserting simulator errors in circuits (itoko and chris)
  * Introduction of a Quantum Program for near-time-computing (lev)
 
