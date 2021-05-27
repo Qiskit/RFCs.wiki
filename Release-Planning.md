@@ -90,7 +90,7 @@ Key contact: [@coruscating](https://github.com/coruscating)
 Current release: n/a 
 
 ### 0.1
-**(approx. date: early June)**
+**(approx. date: late June after Terra's release)**
  * First release: key experiments like RB, tomography, QV, T1, T2*
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
