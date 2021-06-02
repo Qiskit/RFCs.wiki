@@ -44,7 +44,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: 0.1    
 
 ### 0.2
-**(approx. date: ??)**
+**(approx. date: late June)**
  * ??
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
@@ -52,7 +52,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: 0.1  
 
 ### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
-**(approx. date: End of June)**
+**(approx. date: Early of July)**
  * [improvements in performance](https://github.com/qiskit/qiskit-machine-learning/issues/57)
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
