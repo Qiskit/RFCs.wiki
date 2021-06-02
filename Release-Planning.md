@@ -51,11 +51,9 @@ Current release: 0.1
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
 Current release: 0.1  
 
-### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
-**(approx. date: Early of July)**
- * [improvements in performance](https://github.com/qiskit/qiskit-machine-learning/issues/57)
- * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
- * Improve PyTorch integration
+### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=60761983e04f602731f47292&repos=137125898,331032371,342885422,333498711,329700534)
+**(approx. date: end of June)**
+ * ??
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
