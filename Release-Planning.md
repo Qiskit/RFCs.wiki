@@ -102,9 +102,9 @@ Current release: n/a
  * First release: key experiments like RB, tomography, QV, T1, T2*
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
-Key contact: None
-Current release: 0.6 
-Mostly frozen. All new development should live in qiskit-experiments.  
+Key contact: None  
+Current release: 0.6  
+Mostly frozen. All new development should live in qiskit-experiments.    
 
 ### 0.7
 **(approx. date: early June, coordinated with qiskit-experiments)**
