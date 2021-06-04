@@ -87,7 +87,7 @@ Current release: 0.13
 to be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
  
 ### 0.14
-**(approx. date: early June, coordinated with qiskit-experiments)**
+**(approx. date: late June, coordinated with qiskit-experiments)**
 
  * ??
 
@@ -107,7 +107,7 @@ Current release: 0.6
 Mostly frozen. All new development should live in qiskit-experiments.    
 
 ### 0.7
-**(approx. date: early June, coordinated with qiskit-experiments)**
+**(approx. date: late June, coordinated with qiskit-experiments)**
  * small additions in topological codes
  * Deprecates the methods and functions that are going to live in qiskit-experiments
  * Once release, it will be in _maintenance and compatibility fixes only_ state until retirement. 
