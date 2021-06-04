@@ -102,13 +102,16 @@ Current release: n/a
  * First release: key experiments like RB, tomography, QV, T1, T2*
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
-Key contact: ??    
+Key contact: None
 Current release: 0.6 
+Mostly frozen. All new development should live in qiskit-experiments.  
 
 ### 0.7
 **(approx. date: early June, coordinated with qiskit-experiments)**
+ * small additions in topological codes
  * Deprecates the methods and functions that are going to live in qiskit-experiments
-
+ * Once release, it will be in _maintenance and compatibility fixes only_ state until retirement. 
+ 
 
 ***
 
