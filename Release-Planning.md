@@ -112,6 +112,18 @@ Mostly frozen. All new development should live in qiskit-experiments.
  * Deprecates the methods and functions that are going to live in qiskit-experiments
  * Once release, it will be in _maintenance and compatibility fixes only_ state until retirement. 
  
+***
+
+# Deprecated packages
+
+
+
+## [qiskit-aqua](https://github.com/Qiskit/qiskit-aqua) 
+Current release: 0.9
+  
+To be archived no sooner than July 2nd, 2021.  
+The code included in qiskit-aqua was split out to separate application repositories, with core algorithm and operator function moving to qiskit-terra.
+
 
 ***
 
