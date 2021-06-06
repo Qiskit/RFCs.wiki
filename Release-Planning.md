@@ -91,8 +91,6 @@ to be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
 
  * ??
 
-
-
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: n/a 
@@ -100,6 +98,14 @@ Current release: n/a
 ### 0.1
 **(approx. date: late June after Terra's release)**
  * First release: key experiments like RB, tomography, QV, T1, T2*
+
+## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
+Key contact: [@jyu00](https://github.com/jyu00)  
+Current release: n/a 
+
+### 0.1
+**(approx. date: ??)**
+ * 
 
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
 Key contact: None  
