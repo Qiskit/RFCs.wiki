@@ -14,7 +14,7 @@ Key contact: [@1ucian0](https://github.com/1ucian0)
 Current release: 0.17
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
-**(approx. date: June 22nd)**
+**(approx. date: June 30nd)**
  * [Enable QV64/128 experiments](https://github.com/qiskit/qiskit-terra/issues/6436):
    * [dynamical decoupling](https://github.com/qiskit/qiskit-terra/issues/6438) (ali)
    * [cplex-based mapper](https://github.com/qiskit/qiskit-terra/issues/6437) (@itoko)
