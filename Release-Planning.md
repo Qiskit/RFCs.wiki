@@ -82,12 +82,12 @@ Current release: 0.1
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@jyu00](https://github.com/jyu00)  
-Current release: 0.13  
+Current release: 0.14  
 
-to be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
+To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
  
-### 0.14
-**(approx. date: late June, coordinated with qiskit-experiments)**
+### 0.15
+**(approx. date: early July, coordinated with qiskit-experiments)**
 
  * ??
 
