@@ -87,9 +87,14 @@ Current release: 0.14
 To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
  
 ### 0.15
-**(approx. date: early July, coordinated with qiskit-experiments)**
+**(approx. date: June 30, coordinated with qiskit-terra)**
 
- * ??
+ * Qiskit Runtime support - remove pickle as serializer
+
+### 0.16
+**(approx. date: late July, coordinated with qiskit-experiments)**
+
+ * Updated ResultsDB interface for qiskit-experiments
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
