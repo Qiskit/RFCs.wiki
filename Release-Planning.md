@@ -101,9 +101,9 @@ Key contact: [@coruscating](https://github.com/coruscating)
 Current release: n/a 
 
 ### 0.1
-**(approx. date: late June, coordinated with Terra's release)**
- * First release: key experiments like RB, tomography, QV, T1, T2*
- * Some basic support for ResultsDB
+**(approx. date: late July)**
+ * First release: RB, tomography, QV, T1, T2*, spectroscopy, discriminator, simple calibrations
+ * Support for ResultsDB for every released experiment
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Key contact: [@jyu00](https://github.com/jyu00)  
