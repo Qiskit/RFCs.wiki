@@ -14,7 +14,7 @@ Key contact: [@1ucian0](https://github.com/1ucian0)
 Current release: 0.17
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
-**(approx. date: June 30nd)**
+**(approx. date: July 2nd)**
  * [Enable QV64/128 experiments](https://github.com/qiskit/qiskit-terra/issues/6436):
    * [dynamical decoupling](https://github.com/qiskit/qiskit-terra/issues/6438) (ali)
    * [cplex-based mapper](https://github.com/qiskit/qiskit-terra/issues/6437) (@itoko)
@@ -44,7 +44,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: 0.1    
 
 ### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=Z2lkOi8vcmFwdG9yL1JlbGVhc2UvNTk4NzA&repos=329700534)
-**(approx. date: June 22)**
+**(approx. date: with terra 0.18)**
  * [Gurobi Optimizer](https://github.com/Qiskit/qiskit-optimization/pull/45)
  * [Model translation framework](https://github.com/Qiskit/qiskit-optimization/pull/122)
  * [Indicator constraint](https://github.com/Qiskit/qiskit-optimization/pull/151)
@@ -56,7 +56,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: 0.1  
 
 ### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=60761983e04f602731f47292&repos=137125898,331032371,342885422,333498711,329700534)
-**(approx. date: End of July)**
+**(approx. date: ??)**
  * [Updated Drivers](https://github.com/Qiskit/qiskit-nature/issues/147)
  * [New QMolecule object](https://github.com/Qiskit/qiskit-nature/issues/148)
  * [Protein Folding](https://github.com/Qiskit/qiskit-nature/issues/150)
@@ -66,7 +66,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: 0.1  
  
 ### 0.2
-**(approx. date: ??)**
+**(approx. date: with terra 0.18)**
  * ??
 
 
@@ -75,7 +75,7 @@ Key contact: [@stefan-woerner](https://github.com/stefan-woerner)
 Current release: 0.1  
  
 ### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
-**(approx. date: Early of July)**
+**(approx. date: with terra 0.18)**
  * [improvements in performance](https://github.com/qiskit/qiskit-machine-learning/issues/57)
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
@@ -87,7 +87,7 @@ Current release: 0.14
 To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
  
 ### 0.15
-**(approx. date: June 30, coordinated with qiskit-terra)**
+**(approx. date: with terra 0.18)**
 
  * Qiskit Runtime support - remove pickle as serializer
 
