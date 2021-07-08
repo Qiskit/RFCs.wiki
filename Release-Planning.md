@@ -67,7 +67,7 @@ Current release: 0.1
  
 ### 0.2
 **(approx. date: with terra 0.18)**
- * ??
+ * [Enhance PortfolioOptimization](https://github.com/Qiskit/qiskit-finance/pull/57)
 
 
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
