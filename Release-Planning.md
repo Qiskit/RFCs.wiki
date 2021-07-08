@@ -2,7 +2,7 @@ This is a living document detailing upcoming releases of qiskit. Dates and conte
 
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 Key contact: [@mtreinish](https://github.com/mtreinish)  
-Current release: 0.26  
+Current release: 0.27  
 https://qiskit.org/documentation/release_notes.html
 
   * Remove Aqua (at the end of deprecation cycle after final release at the end of June)
