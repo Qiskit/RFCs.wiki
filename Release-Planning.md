@@ -14,12 +14,12 @@ Key contact: [@1ucian0](https://github.com/1ucian0)
 Current release: 0.17
 
 ### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
-**(approx. date: July 2nd)**
+** date: July 12th ** released!
  * [Enable QV64/128 experiments](https://github.com/qiskit/qiskit-terra/issues/6436):
-   * [dynamical decoupling](https://github.com/qiskit/qiskit-terra/issues/6438) (ali)
-   * [cplex-based mapper](https://github.com/qiskit/qiskit-terra/issues/6437) (@itoko)
-   * [pulse-optimized SU4](https://github.com/qiskit/qiskit-terra/issues/6439) (@ewinston/lev)
- * ID-as-Delay is going to be deprecated (kevin)
+   * [dynamical decoupling](https://github.com/qiskit/qiskit-terra/issues/6438)
+   * [cplex-based mapper](https://github.com/qiskit/qiskit-terra/issues/6437)
+   * [pulse-optimized SU4](https://github.com/qiskit/qiskit-terra/issues/6439)
+ * ID-as-Delay is going to be deprecated
 
 ### [0.19](https://github.com/Qiskit/qiskit-terra/milestone/18) 
 **(approx. date: mid-August)**
