@@ -82,12 +82,12 @@ Current release: 0.1
 
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@jyu00](https://github.com/jyu00)  
-Current release: 0.14  
+Current release: 0.15
 
 To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
  
 ### 0.15
-**(approx. date: with terra 0.18)**
+**(released 7/12)**
 
  * Qiskit Runtime support - remove pickle as serializer
 
