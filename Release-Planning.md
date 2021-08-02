@@ -11,10 +11,7 @@ https://qiskit.org/documentation/release_notes.html
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
 Key contact: [@1ucian0](https://github.com/1ucian0)  
-Current release: 0.17
-
-### [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
-** date: July 12th ** released!
+Current release: [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17) 
  * [Enable QV64/128 experiments](https://github.com/qiskit/qiskit-terra/issues/6436):
    * [dynamical decoupling](https://github.com/qiskit/qiskit-terra/issues/6438)
    * [cplex-based mapper](https://github.com/qiskit/qiskit-terra/issues/6437)
