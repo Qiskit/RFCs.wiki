@@ -32,7 +32,7 @@ Current release: 0.8
 Key contact: [@chriseclectic](https://github.com/chriseclectic)  
 
 ### 0.9
-**(approx. date: ??)**
+**(approx. date: mid/late August)**
  * ??
 
 
