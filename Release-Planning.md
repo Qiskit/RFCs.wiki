@@ -44,7 +44,7 @@ Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-607
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
 
-## 0.3 (approx. date: ??)
+### 0.3 (approx. date: ??)
  * ??
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
@@ -59,47 +59,38 @@ Current release: 0.1
 
 ## [qiskit-finance](https://github.com/Qiskit/qiskit-finance)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
-Current release: 0.1  
- 
-### 0.2
-**(approx. date: with terra 0.18)**
+Current release: 0.2
  * [Enhance PortfolioOptimization](https://github.com/Qiskit/qiskit-finance/pull/57)
 
+### 0.3 (approx. date: ??)
+ * ??
 
 ## [qiskit-machine-learning](https://github.com/Qiskit/qiskit-machine-learning)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
-Current release: 0.1  
- 
-### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
-**(approx. date: with terra 0.18)**
+Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=607fee8bbee65b9366b361ed&repos=333498711)
  * [improvements in performance](https://github.com/qiskit/qiskit-machine-learning/issues/57)
  * [Migrate QGANs to new interfaces](https://github.com/qiskit/qiskit-machine-learning/issues/48)
  * Improve PyTorch integration
 
+### 0.3 (approx. date: ??)
+ * ??
+
 ## [qiskit-ibmq-provider](https://github.com/Qiskit/qiskit-ibmq-provider/) 
 Key contact: [@jyu00](https://github.com/jyu00)  
-Current release: 0.15
 
-To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)
- 
-### 0.15
-**(released 7/12)**
+*To be moved and renamed (https://github.com/Qiskit-Partners/qiskit-ibm)*
 
- * Qiskit Runtime support - remove pickle as serializer
-
-### 0.16
-**(approx. date: late July, coordinated with qiskit-experiments)**
-
+Current release: 0.16
  * Updated ResultsDB interface for qiskit-experiments
 
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
-Current release: n/a 
-
-### 0.1
-**(approx. date: late July)**
+Current release: 0.1
  * First release: RB, tomography, QV, T1, T2*, spectroscopy, discriminator, simple calibrations
  * Support for ResultsDB for every released experiment
+
+### 0.2 (approx. date: ??)
+ * ??
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Key contact: [@jyu00](https://github.com/jyu00)  
@@ -112,7 +103,7 @@ Current release: n/a
 ## [qiskit-ignis](https://github.com/Qiskit/qiskit-ignis)
 Key contact: None  
 Current release: 0.6  
-Mostly frozen. All new development should live in qiskit-experiments.    
+*Mostly frozen. All new development should live in qiskit-experiments*
 
 ### 0.7
 **(approx. date: late June, coordinated with qiskit-experiments)**
