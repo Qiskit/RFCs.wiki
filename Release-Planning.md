@@ -36,15 +36,16 @@ Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
-Current release: 0.1    
-
-### [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=Z2lkOi8vcmFwdG9yL1JlbGVhc2UvNTk4NzA&repos=329700534)
+Current release: [0.2](https://app.zenhub.com/workspaces/qiskit-applications-60755aa7f71df80010ea5629/board?releases=Z2lkOi8vcmFwdG9yL1JlbGVhc2UvNTk4NzA&repos=329700534)
 **(approx. date: with terra 0.18)**
  * [Gurobi Optimizer](https://github.com/Qiskit/qiskit-optimization/pull/45)
  * [Model translation framework](https://github.com/Qiskit/qiskit-optimization/pull/122)
  * [Indicator constraint](https://github.com/Qiskit/qiskit-optimization/pull/151)
  * [Code cleanup](https://github.com/Qiskit/qiskit-optimization/pull/114)
  * [Bug fixes](https://github.com/Qiskit/qiskit-optimization/pull/97)
+
+## 0.3 (approx. date: ??)
+ * ??
 
 ## [qiskit-nature](https://github.com/Qiskit/qiskit-nature)
 Key contact: [@stefan-woerner](https://github.com/stefan-woerner)  
