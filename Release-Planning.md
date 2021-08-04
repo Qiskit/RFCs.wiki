@@ -20,12 +20,10 @@ Current release: [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17)
 
 ### [0.19](https://github.com/Qiskit/qiskit-terra/milestone/18) 
 **(approx. date: mid-August)**
- * Initial QASM3 i/o support (luciano)
- * control flow in circuits (kevin)
- * inserting simulator errors in circuits (itoko and chris)
- * Introduction of a Quantum Program for near-time-computing (lev)
-
-
+ * Initial QASM3 i/o support (luciano) with control flow in circuits (kevin)
+ * inserting simulator errors in circuits (itoko chris jake)
+ * EvolutionGate (julien)
+ * ISA definition (ali and matt)
 
 ## [qiskit-aer](https://github.com/Qiskit/qiskit-aer) 
 Current release: 0.8  
