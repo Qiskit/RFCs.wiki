@@ -19,7 +19,7 @@ Current release: [0.18](https://github.com/Qiskit/qiskit-terra/milestone/17)
  * ID-as-Delay is going to be deprecated
 
 ### [0.19](https://github.com/Qiskit/qiskit-terra/milestone/18) 
-**(approx. date: mid-August)**
+**(approx. date: mid-September)**
  * Initial QASM3 i/o support (luciano) with control flow in circuits (kevin)
  * inserting simulator errors in circuits (itoko chris jake)
  * EvolutionGate (julien)
