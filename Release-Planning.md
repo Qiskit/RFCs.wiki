@@ -85,11 +85,12 @@ Current release: 0.16
 ## [qiskit-experiments](https://github.com/Qiskit/qiskit-experiments)
 Key contact: [@coruscating](https://github.com/coruscating)  
 Current release: 0.1
- * First release: RB, tomography, QV, T1, T2*, spectroscopy, discriminator, simple calibrations
+ * First release: RB, tomography, QV, T1, T2*, spectroscopy, simple calibrations
  * Support for ResultsDB for every released experiment
 
-### 0.2 (approx. date: ??)
- * ??
+### 0.2 (approx. date: September?)
+ * Serialized experiment class
+ * Bug fixes
 
 ## [qiskit-runtime](https://github.com/Qiskit-Partners/qiskit-runtime)
 Key contact: [@jyu00](https://github.com/jyu00)  
