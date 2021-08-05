@@ -31,7 +31,7 @@ Key contact: [@chriseclectic](https://github.com/chriseclectic)
 
 ### 0.9
 **(approx. date: mid/late August)**
- * ??
+ * [Cluster backend](https://github.com/Qiskit/qiskit-aer/pull/1281) ([for shots](https://github.com/Qiskit/qiskit-aer/pull/1298)) with Dask
 
 
 ## [qiskit-optimization](https://github.com/Qiskit/qiskit-optimization)
