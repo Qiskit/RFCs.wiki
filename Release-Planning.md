@@ -2,11 +2,16 @@ This is a living document detailing upcoming releases of qiskit. Dates and conte
 
 ## [qiskit](https://github.com/Qiskit/qiskit) (metapackage) 
 Key contact: [@mtreinish](https://github.com/mtreinish)  
-Current release: 0.27  
 https://qiskit.org/documentation/release_notes.html
 
-  * Remove Aqua (at the end of deprecation cycle after final release at the end of June)
-  * Remove Ignis (once deprecated 3 months after the deprecation release)
+ * Remove qiskit-aqua (at the end of deprecation cycle, after final release at the end of June)
+ * Remove qiskit-ignis (once deprecated, 3 months after the deprecation release)
+ * Remove qiskit-ibmq-provider (once deprecated 3 months after the deprecation release)
+
+### September release
+  * qiskit-aqua: to be removed
+  * qiskit-ignis: to be marked as deprecated. It is replaced by qiskit-experiments.
+  * qiskit-ibmq-provider: to be marked as deprecated. It is replaced by qiskit-ibm.
 
 
 ## [qiskit-terra](https://github.com/Qiskit/qiskit-terra/) 
@@ -114,8 +119,6 @@ Current release: 0.6
 ***
 
 # Deprecated packages
-
-
 
 ## [qiskit-aqua](https://github.com/Qiskit/qiskit-aqua) 
 Current release: 0.9
